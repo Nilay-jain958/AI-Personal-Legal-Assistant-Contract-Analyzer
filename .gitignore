@@ -1,0 +1,37 @@
+# Environment files (never commit secrets)
+.env
+.env.*
+**/.env
+**/.env.*
+!**/.env.example
+
+# Python virtual environments & cache
+.venv/
+**/.venv/
+venv/
+**/venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Raw Bare Act PDFs, logs & local databases
+lawAI-main/acts/
+*.log
+*.sqlite3*
+
+# Flutter / Dart build & tool caches
+lawai_mobile/.dart_tool/
+lawai_mobile/build/
+lawai_mobile/.flutter-plugins-dependencies
+lawai_mobile/**/ephemeral/
+lawai_mobile/android/app/debug
+lawai_mobile/android/app/profile
+lawai_mobile/android/app/release
+**/*.keystore
+**/*.jks
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/

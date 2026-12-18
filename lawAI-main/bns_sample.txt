@@ -1,0 +1,14 @@
+1. Short title, extent and commencement.—(1) This Act may be called the Bharatiya Nyaya Sanhita, 2023.
+(2) It shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint.
+
+2. Definitions.—In this Sanhita, unless the context otherwise requires,—
+(1) "act" denotes as well a series of acts as a single act;
+(2) "animal" means any living creature, other than a human being;
+
+3. General Explanations.—Throughout this Sanhita every definition of an offence, every penal provision, and every illustration of every such definition or penal provision, shall be understood subject to the exceptions contained in the Chapter entitled "General Exceptions", though those exceptions are not repeated in such definition, penal provision, or illustration.
+
+302. Punishment for murder.—Whoever commits murder shall be punished with death, or imprisonment for life, and shall also be liable to fine.
+
+303. Punishment for culpable homicide not amounting to murder.—Whoever commits culpable homicide not amounting to murder shall be punished with imprisonment for life.
+
+304. Causing death by negligence.—Whoever causes the death of any person by doing any rash or negligent act not amounting to culpable homicide, shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both.
